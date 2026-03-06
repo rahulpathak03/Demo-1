@@ -1,1 +1,2 @@
-# Demo-1
+#(input), ("Name")
+print, "rahul"
